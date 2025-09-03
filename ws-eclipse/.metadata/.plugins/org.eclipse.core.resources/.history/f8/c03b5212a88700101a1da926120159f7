@@ -1,0 +1,10 @@
+package aprendizado;
+
+public class scannerEntradaDados_next_nextInt_nextDouble_nextLine_ {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,15 @@
+
+public class Main {
+
+	public static void main(String[] args) {
+		
+		System.out.print("SASA vamos LER?");
+		System.out.println("Olá");
+		
+		int idade = 32;
+		char sexo ='F';
+		
+		System.out.println(idade, sexo);
+	}
+
+}

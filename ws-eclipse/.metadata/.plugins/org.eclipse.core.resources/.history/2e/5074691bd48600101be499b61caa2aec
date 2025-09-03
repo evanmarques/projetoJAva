@@ -1,0 +1,16 @@
+
+public class Main {
+
+	public static void main(String[] args) {
+		
+		System.out.print("SASA vamos LER?");
+		System.out.println("Olá");
+		
+		int idade = 32;
+		double tamanho = 1.68;
+		
+		
+		System.out.println(idade, tamanho);
+	}
+
+}

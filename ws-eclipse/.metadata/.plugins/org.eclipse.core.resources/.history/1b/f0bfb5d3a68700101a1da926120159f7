@@ -1,0 +1,10 @@
+package aprendizado;
+
+public class formulasCalculoPontoFlutuante {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
